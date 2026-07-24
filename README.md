@@ -23,7 +23,8 @@ O objetivo não foi só "fazer uma página bonita", mas construir algo com a mes
 
 ## Preview
 
-![Preview da landing page Flowly](https://api.microlink.io/?url=https://flowly-landing-ashen.vercel.app&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=800)
+![Preview da landing page Flowly](<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2ec47c3c-e925-4d12-95e6-84711aca7130" />
+)
 
 ## Funcionalidades
 
